@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <link rel="stylesheet" href="style.css" type="text/css">
+    <title>Peter Harvey</title>
+</head>
+<body>
+
+<nav>
+    <div class="logo">
+        <img src="Sans%20titre%20-%201.png" alt="Logo">
+    </div>
+
+    <ul>
+        <li><a href="#accueil">Accueil</a></li>
+        <li><a href="#artiste">Artiste</a></li>
+        <li><a href="#projets">Projets</a></li>
+        <li><a href="#oeuvres">Œuvres</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+
+    <div id="burger">
+        <div class="bar"></div>
+        <div class="bar"></div>
+        <div class="bar"></div>
+    </div>
+
+</nav>
+
+<!-- ACCUEIL -->
+<div class="slide" id="accueil">
+    <div id="video-fond">
+        <video src="images/fond%20géometrique.mp4" autoplay muted loop></video>
+    </div>
+    <div class="info">
+        <img src="Peter%20Harvey.png" alt="Logo">
+
+        <div class="text">
+            <h1>PETER HARVEY</h1>
+            <h2>PIERRE CHARLES</h2>
+            <h3>ARTISTE MULTIDISCIPLINAIRE</h3>
+
+            <p>
+                À travers ses œuvres, il essaie de montrer qu’à travers les ombres il y a toujours de la lumière.
+                Même dans les moments difficiles, il existe des chemins possibles et de l’espoir.
+            </p>
+
+        </div>
+    </div>
+
+
+
+</div>
+
+<!-- ARTISTE -->
+<div class="slide anim" id="artiste">
+
+    <div class="Peter">
+        <img src="Logo%20Peter%20Harvey.png" alt="">
+    </div>
+
+    <div class="title">
+        <h2>QUI EST-CE ?</h2>
+
+        <p>
+            Son nom d’artiste Peter Harvey, le créateur qui s’appelle Pierre Charles est un artiste belge multidisciplinaire né le 05 novembre 1997 à Etterbeek, à Bruxelles. Il touches plusieurs domaines d’art comme: La musique, le graphisme, l’audiovisuel et l’artisanat/lutherie.Peter Harvey est également entrepreneur polymath et militant autiste.
+        </p>
+
+        <a href="https://sites.google.com/view/posearts-studio/about-me" target="_blank" class="btn">
+            Découvrir ses projets et à propos de l'artiste
+        </a>
+    </div>
+
+</div>
+
+<!-- PROJETS -->
+<div class="slide anim" id="projets">
+
+    <div class="Groupe">
+        <img src="NEW%20LOGO.png">
+    </div>
+
+    <div class="title">
+        <h2>PROJETS</h2>
+
+        <p>Peter Harvey travaille principalement dans la musique, et il est en train de préparer son propre studio où il pourra créer encore plus. Viennent ensuite le graphisme, l’audiovisuel et l’artisanat.Les Smileys est un groupe crée en 2017, avec une mission précise: Utiliser la musique comme moyen de véhiculer la joie, l’union et une énergie positive.</p>
+
+        <a href="https://sites.google.com/view/smileysband/home" target="_blank" class="btn">
+            Voir le site des Smileys
+        </a>
+    </div>
+
+    <div class="musicien">
+        <video  controls style="height: 40vh;width: auto" src="images/Artiste.mp4" autoplay muted loop></video>
+    </div>
+</div>
+
+<!-- OEUVRES -->
+<div class="slide anim" id="oeuvres">
+
+    <h2>ŒUVRES</h2>
+
+
+
+    <div class="studio">
+        <img src="EOLE%20STUDIO%20(1).png">
+    </div>
+
+
+    <p>Peter Harvey co-dirige EOLE Studio avec le créateur du studio, Serge Haelterman depuis 2023. Ce collectif et atelier vidéo inclusif est né dans le cadre EOLE ASBL Terre des 4 Vents, concentré sur l’autisme et la neurodiversité à travers l’image et du son.Peter Harvey, qui a aussi effectué des projets de graphisme, est l'auteur de quelques-uns des exemples de travaux présentés ci-dessous. Sachez qu'il est le créateur des logos de PoseArt Studio, The Oasistic et EOLE Studio.      </p>
+
+    <a href="https://sites.google.com/view/eolestudiocollectif/" target="_blank" class="btn">
+        Découvrir EOLE Studio
+    </a>
+
+    <div class="galerie">
+        <img src="1%20(4).png">
+        <img src="NEW%20LOGO.png">
+        <img src="EOLE%20STUDIO.png">
+        <img src="LOGO%20%231.png">
+        <img src="1%20(5).png">
+        <img src="Peter%20Harvey%20DJ%201.png">
+    </div>
+
+</div>
+
+<!-- CONTACT -->
+<div class="slide anim" id="contact">
+
+    <div class="boite"> <img src="Sans%20titre%20-%201.png"></div>
+
+    <div class="droite">
+
+        <form action="peterharvey@posestudioart.be" method="POST">
+            <h2>Contact</h2>
+            <input type="text" name="nom" id="nom" placeholder="Name">
+            <input type="email" name="email" id="email" placeholder="Email">
+            <textarea name="message" id="message" placeholder="Message"></textarea>
+            <input type="submit" value="Submit">
+        </form>
+
+    </div>
+
+    <h3>peterharvey@posestudioart.be</h3>
+    <h3>Rue Lannoy, 7 Ixelles 1050 Belgique</h3>
+    <h3>+32 497 23 93 60</h3>
+
+</div>
+
+<script>
+    const burger = document.getElementById("burger");
+    const menu = document.querySelector("nav ul");
+
+    burger.addEventListener("click", () => {
+        menu.classList.toggle("active");
+        burger.classList.toggle("cross");
+    });
+</script>
+
+</body>
+</html>

@@ -1,0 +1,631 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600&family=Titan+One&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: 'Montserrat', sans-serif;
+}
+
+
+/* NAV */
+nav {
+    position: sticky;
+    top: 0;
+    background: #e3f2ff;
+    display: flex;
+    align-items: center;
+    padding: 5px 5px;
+    z-index: 100;
+}
+
+.logo img {
+    height: 65px;
+    margin-left: 3vw;
+}
+
+nav ul {
+    margin-left: 15vw;
+    display: flex;
+    list-style: none;
+    gap: 10vw;
+    /*padding: 10px 400px 10px 10px;*/
+}
+
+nav ul li {
+  font-size: 15px;
+}
+nav ul li:hover{
+    background: #ffffff;
+}
+
+
+nav ul li a {
+    text-decoration: none;
+    color: #2b75bb;
+    font-weight: 600;
+}
+
+
+/* SECTIONS */
+.slide {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    box-sizing: border-box;
+    padding: 60px;
+}
+
+.slide p{
+    padding: 50px 50px 50px 30px;
+    max-width: 600px;
+    margin-left:-30px;
+}
+
+#accueil p{
+
+    padding: 15px 0px 10px 31px;
+}
+
+@keyframes degrade{
+    0%   { background-position: 0%   50%; }
+    25%  { background-position: 50%  0%;  }
+    50%  { background-position: 100% 50%; }
+    75%  { background-position: 50%  100%;}
+    100% { background-position: 0%   50%; }
+}
+
+.anim{
+    animation-name: degrade;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+    background-size: 400% 400%;
+}
+
+
+/* ACCUEIL */
+
+
+#accueil {
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    color: white;
+    position: relative;
+}
+
+
+#accueil img {
+    width: 350px;
+    object-fit: contain;
+
+}
+
+.text h1 {
+    font-family: 'Titan One';
+    font-size: 64px;
+    color: #FFD000;
+}
+
+.text h2 {
+    font-size: 30px;
+    font-family: Montserrat;
+}
+
+.text h3 {
+    color: #FFD000;
+    margin: 10px 0;
+}
+
+.text p {
+    max-width: 500px;
+
+
+}
+
+#video-fond{
+    position: absolute;
+    inset: 0;
+    z-index: 9;
+}
+
+#video-fond video{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.info{
+    display: flex;
+    gap: 50px;
+    position: relative;
+    z-index: 10;
+}
+
+
+/* ARTISTE */
+#artiste {
+
+    background-image: linear-gradient(
+            to bottom right,
+            #00fff2,
+            #0085ff,
+            #00fff2
+    );
+    position: relative;
+
+   /* background: linear-gradient(90deg, #00fff2, #0085ff);*/
+
+    color: white;
+}
+
+
+.Peter img {
+    width: 350px;
+    border-radius: 20px;
+}
+
+
+/* PROJETS */
+
+#projets{
+    background-image: linear-gradient(
+            to bottom right,
+            #ffdd00,
+            #ff7700,
+            #FF7C60,
+            #ffdd00
+    );
+    position: relative;
+}
+
+/*
+#projets {
+    background: linear-gradient(90deg, #ffdd00, #ff7700);
+    position: relative;
+}
+ */
+
+.Groupe img {
+    width: 350px;
+}
+.musicien{
+    font-size: 100%;
+
+}
+
+/* OEUVRES */
+#oeuvres {
+    background-image: linear-gradient(
+            to bottom right,
+            #00fff2,
+            #0085ff,
+            #00fff2
+    );
+    position: relative;
+    color: white;
+    flex-direction: column;
+    min-height: 130vh;
+}
+   /* background: linear-gradient(90deg, #00fff2, #0085ff);/**/
+
+
+
+.studio img {
+    width: 600px;
+    margin-bottom: -50px;
+    font-size: 150px;
+
+}
+
+.galerie {
+    display: grid;
+    grid-template-columns: repeat(6,1fr);
+    gap: 30px;
+    margin-top: 20px;
+}
+
+.galerie img {
+    width: 200px;
+}
+
+/* CONTACT */
+#contact {
+    background-image: linear-gradient(
+            to bottom right,
+            #ffdd00,
+            #ff7700,
+            #FF7C60,
+            #ffdd00
+    );
+    position: relative;
+    flex-direction: column;
+    text-align: center;
+    min-height: 140vh;
+}
+
+#contact p {
+
+    padding: 5px 5px 5px 5px;
+
+
+}
+
+.boite{
+    background-color: white;
+    padding: 35px 35px 35px 35px;
+    border-radius:50px;
+    box-shadow: 3px 3px rgb(0 0 0.50);;
+
+}
+
+.boite img {
+    width: 150px;
+}
+
+.droite {
+    background-color: #ffffff;
+    min-height: 60vh;
+    box-shadow: 2px 2px 6px rgba(0,0,0,0.40);
+    height: auto;
+
+
+}
+.droite h2 {
+    color: black;
+    font-family: 'Titan One';
+    text-shadow: none;
+    margin-top: 40px;
+}
+.gauche, .droite {
+    width: 50%;
+    height: 100%;
+    padding: 0px 15px 15px 15px;
+}
+
+#contact form input {
+    display: block;
+    width: 100%;
+    margin: 20px 20px;
+    font-size: 18px;
+    border: none;
+    border-bottom-width: medium;
+    border-bottom-style: none;
+    border-bottom-color: currentcolor;
+    border-bottom: solid 1px black;
+
+
+}
+
+#contact form input {
+    display: block;
+    width: 100%;
+    margin: 20px 0;
+    font-size: 18px;
+    font-family: montserrat;
+    border: none;
+    border-bottom-width: medium;
+    border-bottom-style: none;
+    border-bottom-color: currentcolor;
+    border-bottom: solid 1px black;
+    padding: 0px 15px 15px 15px;
+}
+
+#contact form textarea {
+    width: 100%;
+    height: 250px;
+    font-size: 18px;
+    font-family: montserrat;
+    resize: none;
+    border: none;
+    border-bottom-width: medium;
+    border-bottom-style: none;
+    border-bottom-color: currentcolor;
+    border-bottom: solid 1px black;
+    padding: 0px 15px 15px 15px;
+}
+
+#contact form input[type="submit"] {
+
+    background-color: white;
+    border: solid 1px black;
+    padding: 10px 10px 10px 10px;
+    font-weight: 600;
+    font-family: montserrat;
+
+
+}
+#contact form input {
+    display: block;
+    width: 100%;
+    margin: 20px auto;
+    font-family: montserrat;
+    font-size: 18px;
+    border: none;
+    border-bottom: solid 1px black;
+    box-sizing: border-box;
+    padding: 0px 15px 15px 15px;
+
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+
+/* TITRES */
+h2 {
+    font-family:'Titan One';
+    font-size: 50px;
+    text-shadow: 3px 3px rgb(0 0 0.3);
+    color: white;
+}
+
+
+/* BOUTONS */
+.btn {
+    display: inline-block;
+    margin-top: -30px;
+    background: #9b1916;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #a51d1d;
+    transform: scale(1.05);
+}
+
+/*** anim burger menu *****/
+
+#burger{
+    display: none;
+    margin-right: 2vw;
+    width: 50px;
+    height: 30px;
+    position: relative;
+    cursor: pointer;
+
+}
+#burger .bar{
+    position:absolute;
+    width:100%;
+    height:2px;
+    background: #2b76bb;
+}
+
+#burger .bar:nth-child(1)
+{
+    top: 0;
+    width: 72%;
+}
+
+#burger .bar:nth-child(2)
+{
+    top: 50%;
+    width: 72%;
+    transform: translateY(-50%);
+}
+
+#burger .bar:nth-child(3)
+{
+    top: 100%;
+    transform: translateY(-100%);
+    width: 72%;
+}
+
+/* animation croix */
+#burger.cross .bar:nth-child(1) {
+    top: 50%;
+    transform: translateY(-50%) rotate(45deg);
+}
+
+#burger.cross .bar:nth-child(2) {
+    transform: translateY(-50%) scaleX(0);
+    opacity: 0;
+}
+
+#burger.cross .bar:nth-child(3) {
+    top: 50%;
+    transform: translateY(-50%) rotate(-45deg);
+}
+
+.bar {
+    transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+@media all and (max-width: 1380px)
+{
+    .galerie {
+        grid-template-columns: repeat(3,1fr);
+    }
+}
+
+
+@media all and (max-width: 992px)
+{
+    .info{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    #accueil img{
+        margin-top: 108px;
+    }
+
+    #artiste img{
+        margin-top: 108px;
+    }
+
+    #projets img{
+        margin-top: 108px;
+    }
+
+    #oeuvres h2{
+        margin-top: 70px;
+    }
+    .boite{
+        margin-top: 70px;
+    }
+
+    nav ul{
+        display: none;
+        margin: auto;
+        margin-top: 15px;
+
+
+    }
+
+    nav ul.active{
+        display:flex;
+        flex-direction: column;
+        position: absolute;
+        top: 60px;
+        left: 0;
+        width: 100%;
+        background: #e3f2ff;
+        padding: 20px;
+        gap: 55px;
+        text-align: center;
+    }
+
+    #artiste, #projets, #oeuvres {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    nav{
+        display: flex;
+        justify-content: space-between;
+    }
+
+    #burger{
+        display: block;
+    }
+
+}
+
+@media all and (max-width: 700px)
+{
+    .galerie {
+        grid-template-columns: repeat(2,1fr);
+    }
+    #burger{
+        display: block;
+
+
+    }
+    #burger .bar{
+        position: absolute;
+        display: block;
+        width: 100%;
+        height: 2px;
+
+    }
+
+
+
+
+}
+
+@media all and (max-width: 768px){
+
+}
+
+@media all and (max-width: 600px){
+    .studio img{
+        width: 100%;
+    }
+    .galerie {
+        grid-template-columns: 1fr;
+    }
+    .droite {
+        background-color: #ffffff;
+        min-height: 60vh;
+        box-shadow: 2px 2px 6px rgba(0,0,0,0.40);
+        height: auto;}
+
+    .gauche, .droite {
+        width: 70%;
+        height: 100%;
+        padding: 15px 15px 15px 15px;
+    }
+
+    .slide{
+        padding: 4vh 8vw;
+    }
+
+    .droite{
+        width: 90%;
+    }
+
+    .droite h2 {
+        color: black;
+        font-family:'Titan One';
+        text-shadow: none;
+        margin-top: 40px;
+    }
+
+    #burger{
+        display: block;
+
+
+    }
+
+    #burger .bar{
+        position: absolute;
+        display: block;
+        width: 100%;
+        height: 2px;;
+
+    }
+
+
+
+
+
+    /* MENU */
+    .menu {
+        width: 280px;
+        background: #e3f2ff;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .menu-nav ul {
+        list-style: none;
+        padding: 0;
+    }
+
+    .menu-nav li {
+        margin: 20px 0;
+    }
+
+    .menu-nav a {
+        text-decoration: none;
+        color: #2b75bb;
+        font-size: 18px;
+        font-weight: 600;
+    }
+
+
+
+}
+
+
+
+
+
+
